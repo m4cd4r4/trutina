@@ -4,7 +4,7 @@ Forensic mortgage fraud detection for Australian lenders. Analyses loan applicat
 
 ![Trutina landing page](docs/screenshots/landing.png)
 
-**Live:** [trutina.com.au](https://trutina.com.au) · independent portfolio project, source available on request
+**Live:** [trutina.com.au](https://trutina.com.au) · independent portfolio project, MIT licensed
 
 ## Why
 
@@ -139,4 +139,4 @@ docker compose up -d
 
 ## License
 
-Proprietary. All rights reserved.
+MIT. See [LICENSE](LICENSE).
